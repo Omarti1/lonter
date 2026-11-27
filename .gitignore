@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.taste-skill/
+.impeccable/
+.hyperframes/
+brag-output/
+test-results/
+*.log

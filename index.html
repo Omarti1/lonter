@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-type="software">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f8f7f2">
+    <meta name="apple-mobile-web-app-title" content="Lonter">
+    <meta name="description" content="Translate words, expressions, and sentences into English. Lonter schedules your next review and works offline.">
+    <meta name="page-type" content="software">
+    <meta name="site-kind" content="software">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+    <title>Lonter · Language practice</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Lonter">
+        <a class="brand" href="#practice" aria-label="Lonter practice">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+          <span>lonter<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="navigation" aria-label="Main navigation" id="navigation"></nav>
+        <div class="sidebar-footer">
+          <button class="install-link" data-action="install" type="button"></button>
+          <div class="device-status" id="device-status"></div>
+        </div>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <div id="breadcrumbs" class="breadcrumbs"></div>
+          <div class="topbar-controls">
+            <button class="mobile-install icon-button" data-action="install" type="button" aria-label="Install Lonter"></button>
+            <button class="language-control" data-action="languages" aria-label="Choose study language" type="button" aria-haspopup="dialog"></button>
+          </div>
+        </header>
+        <main class="content" id="content" tabindex="-1" data-enter></main>
+      </div>
+    </div>
+    <dialog class="app-dialog" id="app-dialog" aria-labelledby="dialog-title"></dialog>
+    <div class="visually-hidden" role="status" id="announcement" aria-live="polite"></div>
+    <div class="notification" id="notification" role="status" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

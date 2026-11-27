@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Lonter app icon">
+  <title>Lonter</title>
+  <!-- Deep espresso rounded badge -->
+  <rect x="0" y="0" width="512" height="512" rx="112" ry="112" fill="#1f211c" />
+  <rect x="3" y="3" width="506" height="506" rx="109" ry="109" fill="none" stroke="#2f322b" stroke-width="4" />
+
+  <!-- Back offset flashcard in vivid amber -->
+  <g transform="translate(290 218) rotate(8)">
+    <rect x="-126" y="-92" width="252" height="184" rx="30" ry="30" fill="#ffbc49" />
+    <!-- Subtle card accent bar on peek edge -->
+    <rect x="-86" y="-56" width="84" height="14" rx="7" fill="#d29d40" />
+  </g>
+
+  <!-- Front flashcard in warm paper with espresso separation stroke -->
+  <g transform="translate(222 292) rotate(-3)">
+    <rect x="-126" y="-92" width="252" height="184" rx="30" ry="30" fill="#f8f7f2" stroke="#1f211c" stroke-width="16" paint-order="stroke fill" />
+    <!-- Tactile flashcard prompt marks -->
+    <circle cx="-78" cy="-42" r="12" fill="#ffbc49" />
+    <rect x="-52" y="-50" width="96" height="16" rx="8" fill="#c8c8c3" />
+    <rect x="-90" y="-2" width="166" height="22" rx="11" fill="#1f211c" />
+    <rect x="-90" y="36" width="114" height="16" rx="8" fill="#9d9d98" />
+  </g>
+</svg>
