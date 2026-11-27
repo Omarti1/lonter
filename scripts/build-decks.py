@@ -187,7 +187,7 @@ def load_lang_meta(iso: str, cache: Path, offline: bool, manifest: dict):
     sent = {}
     for r in rows(fetch(f"{iso}/{iso}_sentences_detailed.tsv.bz2", cache, offline, manifest)):
         if len(r) >= 4 and r[1] == iso:
-            sent[int(r[0])] = (nfc(r[2]), r[3] if r[3] != "\\N" else "")
+            sent[int(r[0])] = (nfc(r[2]), r[3] if r[3] not in ("\\N", "") else "(no owner)")
     bad = set()
     good = set()
     for r in rows(fetch(f"{iso}/{iso}_tags.tsv.bz2", cache, offline, manifest)):
